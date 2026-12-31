@@ -4,7 +4,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/loop-fashion-rental/',
+ base: '/fashion-rental-app/',
   server: {
     port: 5173,
     open: true,
